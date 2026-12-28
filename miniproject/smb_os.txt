@@ -1,0 +1,17 @@
+# Nmap 7.95 scan initiated Mon Dec 28 06:56:37 2026 as: nmap --script smb-os-discovery -p 445 -oN smb_os.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.00024s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+
+Host script results:
+| smb-os-discovery: 
+|   OS: Unix (Samba 3.0.20-Debian)
+|   Computer name: metasploitable
+|   NetBIOS computer name: 
+|   Domain name: localdomain
+|   FQDN: metasploitable.localdomain
+|_  System time: 2026-12-28T01:56:49-05:00
+
+# Nmap done at Mon Dec 28 06:56:50 2026 -- 1 IP address (1 host up) scanned in 13.17 seconds
